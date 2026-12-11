@@ -1,0 +1,1 @@
+Create `sales_analysis.ipynb` in VS Code or Jupyter. Suggested sections: load data, inspect shape/types, missing values, duplicates, distributions, monthly trend, regional sales, top products, and validation against SQL.
