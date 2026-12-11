@@ -105,8 +105,6 @@ git init
 git add .
 git commit -m "Initial sales performance dashboard project"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/Sales-Performance-Dashboard.git
+git remote add origin https://github.com/Your-USERNAME/HCL_ProjectTask_Sales-Performance-Dashboard.git
 git push -u origin main
 ```
-
-Replace the remote URL with your own GitHub repository URL. Do not commit passwords, database credentials, private data, or large licensed datasets.
